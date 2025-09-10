@@ -14,6 +14,7 @@ export default function AudioPage() {
         src={coverArt}
         alt="procellent song cover art"
         fill
+        priority
         className="object-cover -z-10"
       />
 
