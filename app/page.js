@@ -25,7 +25,7 @@ export default function AudioPage() {
       </h1>
 
       {/* Card (always centered) */}
-      <div className="relative z-10 bg-white/90 backdrop-blur-md rounded-2xl shadow-xl p-6 sm:p-8 w-full max-w-md text-center">
+      <div className="relative z-10 bg-white/60 rounded-2xl shadow-xl p-6 sm:p-8 w-full max-w-md text-center">
         <h2 className="text-lg sm:text-xl md:text-2xl font-bold mb-2 text-blue-700">
           Listen & Download
         </h2>
